@@ -5,5 +5,13 @@
 * Исходный код
 * Документация
 * Системы сборки
-* Кейс внедрений
+* Кейсы внедрения
 
+## Технология
+
+1. 360/Web
+1. Mobile/AR
+1. Mobile/VR
+1. Desktop/VR
+1. Desktops/Cave/Panorama
+1. Haptic+Motion platform
