@@ -22,9 +22,8 @@
 
 https://en.wikipedia.org/wiki/OpenXR
 
-
 ## Готовые решения
 
+https://github.com/jeromeetienne/AR.js - Efficient Augmented Reality for the Web - 60fps on mobile! 
 
-
-
+https://github.com/aframevr/aframe - Web framework for building virtual reality experiences. 
