@@ -15,3 +15,16 @@
 1. Desktop/VR
 1. Desktops/Cave/Panorama
 1. Haptic+Motion platform
+
+## Консорциумы
+
+### OpenXR
+
+https://en.wikipedia.org/wiki/OpenXR
+
+
+## Готовые решения
+
+
+
+
